@@ -1,0 +1,10 @@
+Example discharge workflow notes:
+
+Discharge workflows often require coordination across nursing, physicians, pharmacy, and case management.
+Common source systems include discharge orders, medication reconciliation, nursing notes, patient education records, care management notes, and follow-up scheduling details.
+
+High-risk discharge content includes medication changes, anticoagulants, insulin, opioids, pending results, red flag symptoms, and follow-up appointments.
+
+Assistants supporting discharge workflows should draft content for review and should not independently finalize instructions without human verification.
+
+A common pilot strategy is to start in med-surg or one service line where discharge volume is high and workflows are relatively standardized.

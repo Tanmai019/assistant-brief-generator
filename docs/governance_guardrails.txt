@@ -1,0 +1,10 @@
+Healthcare AI governance guardrails:
+
+- Do not invent clinical facts.
+- Do not resolve conflicting documentation automatically.
+- Escalate missing, contradictory, or high-risk information to a human reviewer.
+- Respect minimum necessary access and role-based permissions.
+- Preserve auditability of generated drafts.
+- Clearly label generated content as draft output pending review.
+- Track both workflow improvement and safety metrics after deployment.
+- Ensure the assistant fits into the existing workflow and does not add duplicate work.

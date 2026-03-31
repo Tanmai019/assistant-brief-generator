@@ -1,0 +1,11 @@
+Business Analyst discovery checklist for healthcare AI assistant design:
+
+- Define the workflow problem in operational terms.
+- Identify primary users, secondary users, and approval owners.
+- Clarify whether the workflow is inpatient, outpatient, revenue cycle, or care coordination.
+- Identify authoritative data sources, not just all available sources.
+- Define where human review is mandatory.
+- Specify what the assistant may draft versus what must remain clinician-authored.
+- Include success metrics across workflow efficiency, quality, safety, and adoption.
+- Pilot in one unit or service line before broad rollout.
+- Surface open questions and assumptions explicitly when the original request is vague.
